@@ -12,4 +12,4 @@ RESULT_DIR = ROOT / "outputs" / "sql_results"
 DB_URL = os.getenv("DB_URL", "postgresql+psycopg2://postgres:postgres@localhost:5432/taxi_db")
 
 MAX_DURATION_MIN = 180
-MAX_SPEED_MPH = 80
+MAX_SPEED_MPH = 70  # magistral və körpü gedişləri saxlanılsın
