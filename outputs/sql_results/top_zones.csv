@@ -1,0 +1,13 @@
+pickup_borough,rnk,pickup_zone,trips,revenue
+Bronx,1,East Concourse/Concourse Village,9,150.95
+Bronx,2,Mott Haven/Port Morris,8,150.34
+Bronx,3,Parkchester,7,129.18
+Brooklyn,1,Fort Greene,38,599.88
+Brooklyn,2,Downtown Brooklyn/MetroTech,36,655.18
+Brooklyn,3,Brooklyn Heights,34,571.54
+Manhattan,1,Midtown Center,226,4105.35
+Manhattan,2,Upper East Side South,207,2909.47
+Manhattan,3,Clinton East,204,3191.05
+Queens,1,JFK Airport,144,8115.16
+Queens,2,LaGuardia Airport,140,5995.37
+Queens,3,Astoria,63,628.89

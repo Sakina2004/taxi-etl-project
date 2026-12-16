@@ -1,0 +1,7 @@
+color,payment,trips,avg_fare,avg_tip,tip_pct
+green,credit card,564,17.02,1.38,8.1
+green,cash,388,10.0,0.0,0.0
+green,Unknown,4,4.13,0.0,0.0
+yellow,credit card,3909,13.08,2.96,22.6
+yellow,cash,1387,12.08,0.0,0.0
+yellow,Unknown,25,12.82,0.0,0.0
