@@ -22,3 +22,20 @@ def add_features(df: pd.DataFrame) -> pd.DataFrame:
     df["pickup_hour"] = df["pickup"].dt.hour
     df["pickup_day"] = df["pickup"].dt.day_name()
     return df
+
+
+def remove_invalid(df: pd.DataFrame):
+    """Məntiqi cəhətdən yanlış sətirləri silir və hər qayda üzrə sayı qaytarır."""
+    rules = {
+        "sərnişin sayı 0": df["passengers"] <= 0,
+        "məsafə 0": df["distance"] <= 0,
+        "müddət <= 0 və ya çox uzun": (df["duration_min"] <= 0) | (df["duration_min"] > MAX_DURATION_MIN),
+        "qeyri-real sürət": df["speed_mph"] > MAX_SPEED_MPH,
+    }
+    report = {name: int(mask.sum()) for name, mask in rules.items()}
+    bad = np.logical_or.reduce([m.to_numpy() for m in rules.values()])
+    return df.loc[~bad].reset_index(drop=True), report
+
+
+def transform(df: pd.DataFrame):
+    return remove_invalid(add_features(fill_missing(df)))
